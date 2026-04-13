@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389971620305",
+    "project_id": "activity14-fcm-a7bcd",
+    "storage_bucket": "activity14-fcm-a7bcd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389971620305:android:54fc6011198b4d29fb70f0",
+        "android_client_info": {
+          "package_name": "com.example.flutter_base_14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp2Z7AtcTJsjfPb_eeranh6m1-qTsnMxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
